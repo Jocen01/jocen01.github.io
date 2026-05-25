@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects &mdash; Jonathan Cederlund</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h4>Research Projects</h4>
+
+      <div class="entry">
+        <h3>Point Cloud Denoising</h3>
+        <div class="meta">2025</div>
+        <p>
+          Explored point cloud denoising using diffusion models and classical signal processing techniques.
+          Investigated score-based denoising in 3D geometric data.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h4>Hackathons</h4>
+
+      <div class="entry">
+        <h3>DigniBite <span class="badge">2nd Place</span></h3>
+        <div class="meta">May 2026</div>
+        <p>
+          Safety-aware assistive feeding robot for individuals with dementia or reduced mobility,
+          built in a 30-hour sprint. Rather than forced feeding, the system delivers an IDDSI Level 6
+          soft food cube to an &ldquo;Autonomy Zone&rdquo; 50&ndash;60 mm from the user, letting the
+          patient complete the final bite independently. A click-to-abort safety policy triggers
+          immediate retraction on any interruption, and food-safe grippers ensured reliable grasping
+          throughout the demo.
+        </p>
+      </div>
+
+      <div class="entry">
+        <h3><a href="https://devpost.com/software/smartfocus-ryh6cd" target="_blank">SmartFocus</a></h3>
+        <div class="meta">February 2026 &mdash; HackEurope</div>
+        <p>
+          Android notification manager that uses an on-device ML model (PyTorch via DJL) to score
+          and group alerts by priority across apps. Keeps users focused without missing important
+          messages, with customizable schedules, per-app rules, and cross-app search &mdash; all
+          processed locally for privacy.
+        </p>
+      </div>
+
+      <div class="entry">
+        <h3>SHIP-IT-RALPH <span class="badge">Top 5</span></h3>
+        <div class="meta">February 2026 &mdash; Florent Venture Partners &times; KTH AI Society Hackathon</div>
+        <p>
+          Orchestration layer for autonomous software development agents. Built on top of a
+          Claude Code agent loop that iterates until all items in a product requirements document
+          are complete. Added real-time progress visibility, version control across iterations,
+          and a UI to monitor agent activity &mdash; addressing the observability gap in long-running
+          autonomous coding sessions.
+        </p>
+      </div>
+
+      <div class="entry">
+        <h3>Verbatiq <span class="badge">Grand Prize</span></h3>
+        <div class="meta">February 2025 &mdash; European Builders League Hackathon, Stockholm</div>
+        <p>
+          AI-powered rhetoric analysis tool that evaluates speech in real time,
+          providing feedback on tone, clarity, and persuasiveness. Built the
+          full pipeline from audio capture to NLP-based scoring.
+        </p>
+      </div>
+
+      <div class="entry">
+        <h3><a href="https://devpost.com/software/research-rag" target="_blank">I-Cite</a></h3>
+        <div class="meta">October 2024 &mdash; AI ATL 24, Atlanta</div>
+        <p>
+          Research engine trained on 20,000+ academic papers that uses RAG and graph algorithms
+          to verify idea originality and surface relevant citations without hallucinating.
+          Users query a topic and receive grounded answers backed by real sources.
+          Built with the Claude API, Jina embeddings, PostgreSQL, and Streamlit.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
