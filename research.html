@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research &mdash; Jonathan Cederlund</title>
+  <meta name="description" content="Research by Jonathan Cederlund: HeatKV (NeurIPS 2026), KV-cache compression at Arm and Lund University, and robotic grasping research at Caltech.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html" class="active">Research</a></li>
+      <li><a href="projects.html">Projects</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h4>Publications</h4>
+
+      <div class="entry">
+        <h3>
+          <a href="https://arxiv.org/abs/2605.14877" target="_blank">
+            HeatKV: Head-tuned KV-cache Compression for Visual Autoregressive Modeling
+          </a>
+        </h3>
+        <div class="meta">
+          <strong>Jonathan Cederlund</strong>, Axel Berg, Durmus Alp Emre Acar, Chuteng Zhou, Pontus Giselsson
+        </div>
+        <div class="meta"><strong>NeurIPS 2026</strong> &mdash; Poster, Sydney, December 2026</div>
+        <div class="meta">
+          <a href="https://arxiv.org/abs/2605.14877" target="_blank">[Paper]</a>
+          <a href="https://arm-research.github.io/heatkv/" target="_blank">[Project Page &amp; Code]</a>
+          <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149898.png" target="_blank">[Poster]</a>
+        </div>
+        <p>
+          Proposes a KV-cache compression method for visual autoregressive models that ranks attention
+          heads by their activity across prior image scales and applies targeted pruning to lower-activity
+          heads. Applied to the Infinity-2B model, the approach achieves a 2&times; reduction in KV-cache
+          memory allocation while preserving image quality and alignment metrics.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h4>Research Experience</h4>
+
+      <div class="entry">
+        <h3>KV-cache Compression for Visual Autoregressive Models</h3>
+        <div class="meta">Spring 2026 &mdash; Master's thesis, Arm &amp; Lund University</div>
+        <div class="meta">
+          Advisors: Prof. Pontus Giselsson (Lund University), Chuteng Zhou, Axel Berg,
+          Durmus Alp Emre Acar (Arm)
+        </div>
+        <p>
+          Developed HeatKV, a head-wise KV-cache compression method for visual autoregressive image
+          generation, including a theoretical guarantee for its greedy head-selection algorithm.
+          The work was accepted at NeurIPS 2026.
+        </p>
+      </div>
+
+      <div class="entry">
+        <h3>Synthetic Data and Flow Matching for Robotic Grasping</h3>
+        <div class="meta">Summer 2025 &mdash; Summer Undergraduate Research Fellowship (SURF), Caltech</div>
+        <div class="meta">Advisor: Prof. Joel Burdick</div>
+        <p>
+          Worked on synthetic RGB-D data generation and flow matching models for robotic grasping.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
